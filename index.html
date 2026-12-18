@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Great Bay Workshop on Intelligent Computing &amp; Optimization 2027</title>
-<meta name="description" content="Great Bay Workshop on Intelligent Computing & Optimization, January 3-4, 2027, Great Bay University, Dongguan, China.">
+<meta name="description" content="Great Bay Workshop on Intelligent Computing &amp; Optimization, January 2-5, 2027, Great Bay University, Dongguan, China. Talks on January 3-4. Hotel directions and visa information.">
 <style>
   /* Self-contained on purpose: no external fonts, scripts or CDNs, so the page loads in mainland China. */
   :root {
@@ -34,6 +34,29 @@
   .when { font-size: 18px; margin: 0; }
   .where { color: var(--muted); margin: 4px 0 0; }
   .official { margin: 12px 0 0; }
+  .quick, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0; }
+  .quick a, .actions button { font-weight: 600; font-size: 15px; }
+  .quick a:first-child, .actions button {
+    background: var(--accent); color: var(--bg); padding: 10px 15px; border: none;
+    border-radius: 5px; text-decoration: none; line-height: 24px; cursor: pointer;
+  }
+  .quick a:hover, nav a:hover, .actions button:hover { text-decoration: underline; }
+  .quick a, .actions button, .directions a { text-underline-offset: 3px; }
+  #hotel, #routes, #visa { scroll-margin-top: 14px; }
+  .directions h3 { font-size: 19px; margin: 24px 0 6px; line-height: 1.35; }
+  .directions p { margin: 6px 0 12px; }
+  .directions .taxi { margin: 18px 0; padding: 16px 20px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); }
+  .taxi h3 { margin: 0; color: var(--accent); font-size: 16px; }
+  .taxi .destination { font-size: clamp(20px, 4vw, 25px); line-height: 1.35; font-weight: 700; margin-top: 12px; }
+  .taxi .driver { line-height: 1.55; font-size: 18px; }
+  .taxi .actions { margin-top: 10px; }
+  .taxi .actions:has(button[hidden]) { display: none; }
+  .taxi a { white-space: nowrap; }
+  .directions figure { margin: 14px 0; }
+  .directions figcaption { margin-top: 6px; font-size: 15px; }
+  .directions ul { margin: 8px 0; padding-left: 1.2em; }
+  .directions li { margin-bottom: 10px; }
+  .paper { display: none; }
   nav { border-bottom: 1px solid var(--line); background: var(--bg); }
   nav .wrap { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 10px; padding-bottom: 10px; font-size: 14px; }
   nav a { text-decoration: none; }
@@ -62,6 +85,23 @@
   @media (max-width: 560px) { .gallery { grid-template-columns: 1fr; } }
   footer { border-top: 1px solid var(--line); margin-top: 40px; }
   footer .wrap { padding-top: 20px; padding-bottom: 32px; color: var(--muted); font-size: 14px; }
+  @media print {
+    body.guide { color: #172136; background: white; font-size: 10.5pt; line-height: 1.36; }
+    .guide header, .guide nav, .guide main > section:not(#travel), .guide footer,
+    .guide .online, .guide .actions, .guide #visa { display: none; }
+    .guide .paper { display: block; font-size: 10pt; color: #1f4e8c; }
+    .guide main, .guide #travel { padding: 0; }
+    .guide h2 { font-size: 18pt; margin-bottom: 6px; }
+    .guide .directions h3 { margin: 10px 0 4px; font-size: 13pt; }
+    .guide .taxi { margin: 9px 0; padding: 9px 15px; }
+    .guide .taxi h3 { margin: 0; font-size: 11pt; }
+    .guide .taxi .destination { margin-top: 6px; font-size: 17pt; }
+    .guide .directions p, .guide .directions li { margin: 4px 0; }
+    .guide .directions figure { margin: 8px 0; }
+    .guide .directions img { max-height: 85mm; width: auto; margin: auto; }
+    .guide figcaption { font-size: 10pt; }
+    .guide a { color: #1f4e8c; }
+  }
 </style>
 </head>
 <body>
@@ -69,9 +109,14 @@
 <header>
   <div class="wrap">
     <h1>Great Bay Workshop on<br>Intelligent Computing &amp; Optimization</h1>
-    <p class="when">January 3–4, 2027 (Sunday–Monday)</p>
+    <p class="when">January 2–5, 2027 &middot; Talks on January 3–4</p>
     <p class="where">Great Bay University, Songshan Lake Campus, Dongguan (located between Shenzhen and Guangzhou), China</p>
-    <p class="official">Official announcement on the Great Bay University website (Chinese and English): <a href="https://www.gbu.edu.cn/zthd_detail/1472.html">www.gbu.edu.cn/zthd_detail/1472.html</a></p>
+    <div class="quick">
+      <a href="#hotel">Show taxi driver</a>
+      <a href="#routes">Airport &amp; train directions</a>
+      <a href="#visa">Visa-free entry</a>
+    </div>
+    <p class="official"><a href="https://www.gbu.edu.cn/zthd_detail/1472.html">Official workshop announcement in English and Chinese</a></p>
     <figure class="hero"><img src="images/campus.jpg" width="1024" height="721" alt="Welcome banner on the Great Bay University campus"></figure>
   </div>
 </header>
@@ -94,7 +139,7 @@
     <h2>About the workshop</h2>
     <p>The goal of this workshop is to bring researchers together to provide a forum for exploring recent advances in optimization for AI, as well as the ways in which advances in AI can inform and shape optimization research.</p>
     <dl class="facts">
-      <dt>Dates</dt><dd>January 3–4, 2027, with registration on January 2 and an excursion on the morning of January 5</dd>
+      <dt>Dates</dt><dd>January 2–5, 2027, with talks on January 3–4</dd>
       <dt>Venue</dt><dd>Great Bay University (GBU), Songshan Lake Campus, Dongguan, Guangdong, China</dd>
       <dt>Sponsors</dt><dd>Mathematical Optimization Branch, Operations Research Society of China; Great Bay University</dd>
       <dt>Host</dt><dd>Center for Intelligent Computing, Great Bay Institute for Advanced Study</dd>
@@ -106,10 +151,10 @@
   <section id="schedule">
     <h2>Schedule</h2>
     <table>
-      <tr><th>Saturday, January 2</th><td>Registration (evening)</td></tr>
+      <tr><th>Saturday, January 2</th><td>Registration</td></tr>
       <tr><th>Sunday, January 3</th><td>Talks</td></tr>
       <tr><th>Monday, January 4</th><td>Talks</td></tr>
-      <tr><th>Tuesday, January 5</th><td>Excursion in the morning; departures in the afternoon</td></tr>
+      <tr><th>Tuesday, January 5</th><td>Open discussion in the morning and departures in the afternoon</td></tr>
     </table>
     <p class="note">Each talk is 40 minutes, including 5 minutes for questions. A detailed program will be posted here once most of the speakers have confirmed.</p>
   </section>
@@ -148,10 +193,48 @@
     </ul>
   </section>
 
-  <section id="travel">
-    <h2>Travel and visa</h2>
-    <p>The nearest airports are Shenzhen Bao'an International Airport (SZX), about 1 hour from the campus by car, and Guangzhou Baiyun International Airport (CAN), about 1.5 hours by car.</p>
-    <p>On November 3, 2025, the Chinese government extended its visa-free policy for citizens of many countries through December 31, 2026 (<a href="https://en.nia.gov.cn/n147418/n147463/c183390/content.html">list of eligible countries</a>). We will post any extension here. If you need a visa, we will provide a formal invitation letter.</p>
+  <section id="travel" class="directions">
+    <p class="paper">Great Bay Workshop on Intelligent Computing &amp; Optimization &nbsp; / &nbsp; January 2–5, 2027</p>
+    <h2>Getting to the workshop hotel</h2>
+    <p>Take a taxi to the <strong>East Gate of Great Bay University, Songshan Lake Campus</strong> in Dongguan. The workshop hotel is beside the gate.</p>
+    <p class="online"><a href="gbwico-2027-arrival.pdf" download>Save the one-page arrival guide (PDF)</a> or take a screenshot of the card below before you travel.</p>
+
+    <div id="hotel" class="taxi">
+      <h3>Show this to your taxi driver</h3>
+      <p class="destination" lang="zh-Hans" id="hotel-name">湾大松山湖学术交流中心酒店</p>
+      <p class="driver" lang="zh-Hans">师傅，您好。请送我到大湾区大学松山湖校区东门旁的学术交流中心酒店，谢谢。<br>广东省东莞市松山湖园区大学路16号10栋东门</p>
+      <p>Building 10, East Gate, 16 Daxue Road, Songshan Lake, Dongguan, Guangdong, China<br>
+      Hotel phone &nbsp;<a href="tel:+8676922899666">+86 769 2289 9666</a></p>
+      <div class="actions">
+        <button type="button" id="copy-name" hidden>Copy Chinese hotel name</button>
+        <span id="copy-status" role="status"></span>
+      </div>
+    </div>
+
+    <h3 id="routes">From the airport or train station</h3>
+    <p>Follow signs to the official taxi rank and show the driver the card above. Allow extra time for traffic.</p>
+    <ul>
+      <li><strong>Shenzhen Bao'an (SZX)</strong> is the closer airport, about 1 hour by <a href="https://www.szairport.com/szairporten/czc/zlm_tt.shtml">taxi from SZX</a>.</li>
+      <li><strong>Guangzhou Baiyun (CAN)</strong> is about 1&frac12; hours away by taxi.</li>
+      <li>For an <strong>airport coach</strong> from either airport, ask for Songshan Lake City Terminal (<span lang="zh-Hans">松山湖候机楼</span>). Check departure times on arrival. From the terminal, take a taxi to the hotel.</li>
+      <li><strong>Train stations</strong> &middot; Dongguan South (<span lang="zh-Hans">东莞南站</span>) is about 30 minutes by taxi. Humen (<span lang="zh-Hans">虎门站</span>) is about 50 minutes.</li>
+    </ul>
+    <p class="online"><a href="https://www.szairport.com/szairporten/lwgdgd/202108/4244d77889b346b186f1d16776d41d02.shtml">Shenzhen airport coach information</a> &middot; <a href="https://www.gbu.edu.cn/campus.html">GBU transport guide (Chinese)</a></p>
+
+    <h3>Finding the right hotel</h3>
+    <p>In a ride-hailing app, enter the Chinese hotel name and check for <strong>16 Daxue Road, Dongguan</strong>. On Trip.com, look for <a href="https://www.trip.com/hotels/dongguan-hotel-detail-133948093/wanda-songshan-lake-academic-exchange-center-hotel/">Wanda Songshan Lake Academic Exchange Center Hotel</a>.</p>
+    <p><a href="https://www.google.com/maps/place/22.894951,113.853754/@22.894951,113.853754,18z/data=!3m1!1e3!4m4!3m3!8m2!3d22.894951!4d113.853754">Open Google Maps in Satellite view</a> or search for <strong>22.894951, 113.853754</strong>. Use the pin to see the hotel complex. Google may return the wrong hotel by name, shift road labels or show Shenzhen. For your ride, use the Chinese address above.</p>
+    <figure>
+      <a href="images/songshan-lake-campus-guide.jpg"><img src="images/songshan-lake-campus-guide.jpg" width="1269" height="684" loading="lazy" alt="Great Bay University campus guide. The hotel is the tower immediately to the left of East Gate in the upper left corner."></a>
+      <figcaption>At the top left, find <strong>Songshan Lake Conference Center</strong> beside East Gate (red 14). Ignore the red 10 on the lawn. <a class="online" href="images/songshan-lake-campus-guide.jpg">Enlarge the campus map</a></figcaption>
+    </figure>
+    <p class="paper">Workshop contact &nbsp; <a href="mailto:liuy@gbu.edu.cn">liuy@gbu.edu.cn</a> &nbsp; &middot; &nbsp; <a href="https://yangliu-op.github.io/gbwico2027/#travel">yangliu-op.github.io/gbwico2027/</a></p>
+
+    <div id="visa">
+      <h3>Visa-free entry for the January 2027 workshop</h3>
+      <p>If you hold an ordinary passport from one of the <a href="https://en.nia.gov.cn/n147418/n147463/c243290/content.html">49 countries listed by China's National Immigration Administration</a>, you may enter China without a visa for an exchange visit of up to <strong>30 days</strong>. On December 1, 2026, China announced an extension of this policy through <strong>December 31, 2028</strong>.</p>
+      <p>Before you travel, check the entry requirements for your passport, purpose of visit and length of stay with your local Chinese embassy or consulate. If you need a formal invitation letter, please <a href="#contact">contact the organizers</a>.</p>
+    </div>
   </section>
 
   <section id="gbu">
@@ -172,8 +255,27 @@
 </main>
 
 <footer>
-  <div class="wrap">Center for Intelligent Computing, Great Bay Institute for Advanced Study, Great Bay University<br>Last updated: November 9, 2026</div>
+  <div class="wrap">Center for Intelligent Computing, Great Bay Institute for Advanced Study, Great Bay University<br>Last updated: December 18, 2026</div>
 </footer>
 
+<script>
+  const copyButton = document.getElementById('copy-name');
+  const hotelName = document.getElementById('hotel-name');
+  const copyStatus = document.getElementById('copy-status');
+  copyButton.hidden = false;
+  copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(hotelName.textContent.trim());
+      copyStatus.textContent = 'Hotel name copied.';
+    } catch {
+      copyStatus.textContent = 'Select the Chinese hotel name above and choose Copy.';
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(hotelName);
+      selection.removeAllRanges();
+      selection.addRange(range);
+    }
+  });
+</script>
 </body>
 </html>
