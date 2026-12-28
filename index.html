@@ -8,13 +8,11 @@
 <style>
   /* Self-contained on purpose: no external fonts, scripts or CDNs, so the page loads in mainland China. */
   :root {
-    --bg: #ffffff; --fg: #1d2330; --muted: #5b6475; --line: #e3e6ec;
-    --accent: #1f4e8c; --accent-soft: #ffffff; --card: #f7f8fa;
+    --bg: #fff; --fg: #000; --muted: #555; --line: #ddd; --card: #f7f7f7;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #12161d; --fg: #e6e9ef; --muted: #a3acbb; --line: #2a313c;
-      --accent: #8fb4e6; --accent-soft: #12161d; --card: #181d25;
+      --bg: #111; --fg: #fff; --muted: #bbb; --line: #444; --card: #1c1c1c;
     }
   }
   * { box-sizing: border-box; }
@@ -25,28 +23,29 @@
                  "PingFang SC", "Microsoft YaHei", sans-serif;
     line-height: 1.6; font-size: 16px;
   }
-  a { color: var(--accent); }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
-  header { background: var(--accent-soft); border-bottom: 1px solid var(--line); }
-  header .wrap { padding-top: 36px; padding-bottom: 28px; }
-  h1, h2 { font-family: Georgia, "Times New Roman", "Songti SC", SimSun, serif; font-weight: 600; }
-  h1 { font-size: clamp(26px, 5vw, 34px); line-height: 1.25; margin: 0 0 14px; }
-  .when { font-size: 18px; margin: 0; }
-  .where { color: var(--muted); margin: 4px 0 0; }
-  .official { margin: 12px 0 0; }
-  .quick, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0; }
-  .quick a, .actions button { font-weight: 600; font-size: 15px; }
-  .quick a:first-child, .actions button {
-    background: var(--accent); color: var(--bg); padding: 10px 15px; border: none;
-    border-radius: 5px; text-decoration: none; line-height: 24px; cursor: pointer;
+  a { color: var(--fg); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header .wrap { padding-top: clamp(28px, 5vw, 52px); }
+  h1, h2 { font-family: Georgia, "Times New Roman", "Songti SC", SimSun, serif; font-weight: 400; }
+  h1 { font-size: clamp(27px, 5vw, 42px); line-height: 1.13; letter-spacing: -.02em; margin: 0 0 20px; text-wrap: balance; }
+  .when { font-size: 17px; margin: 0; }
+  .where { color: var(--muted); margin: 3px 0 0; font-size: 15px; }
+  .official { margin: 16px 0 0; font-size: 15px; }
+  .quick, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 22px; margin: 18px 0 0; }
+  .quick a { font-size: 15px; padding: 4px 0; }
+  .quick .programme { font-weight: 600; }
+  .actions button {
+    font: inherit; font-size: 15px; cursor: pointer; padding: 8px 14px;
+    color: var(--fg); background: var(--bg); border: 1px solid var(--muted); border-radius: 2px;
   }
-  .quick a:hover, nav a:hover, .actions button:hover { text-decoration: underline; }
-  .quick a, .actions button, .directions a { text-underline-offset: 3px; }
+  nav a:hover, .actions button:hover { text-decoration: underline; }
   #hotel, #routes, #visa { scroll-margin-top: 14px; }
   .directions h3 { font-size: 19px; margin: 24px 0 6px; line-height: 1.35; }
   .directions p { margin: 6px 0 12px; }
-  .directions .taxi { margin: 18px 0; padding: 16px 20px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); }
-  .taxi h3 { margin: 0; color: var(--accent); font-size: 16px; }
+  .directions .taxi { margin: 18px 0; padding: 16px 20px; background: var(--card); border: 1px solid var(--line); }
+  .taxi h3 { margin: 0; font-size: 16px; }
   .taxi .destination { font-size: clamp(20px, 4vw, 25px); line-height: 1.35; font-weight: 700; margin-top: 12px; }
   .taxi .driver { line-height: 1.55; font-size: 18px; }
   .taxi .actions { margin-top: 10px; }
@@ -57,11 +56,10 @@
   .directions ul { margin: 8px 0; padding-left: 1.2em; }
   .directions li { margin-bottom: 10px; }
   .paper { display: none; }
-  nav { border-bottom: 1px solid var(--line); background: var(--bg); }
-  nav .wrap { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 10px; padding-bottom: 10px; font-size: 14px; }
-  nav a { text-decoration: none; }
+  nav .wrap { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-top: 14px; padding-bottom: 14px; font-size: 15px; }
+  nav a { color: var(--fg); text-decoration: none; }
   main section { padding: 32px 0 8px; }
-  h2 { font-size: 22px; margin: 0 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
   .facts { display: grid; grid-template-columns: 170px 1fr; gap: 8px 16px; margin: 0; }
   .facts dt { color: var(--muted); }
   .facts dd { margin: 0; }
@@ -70,7 +68,7 @@
   th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
   th { width: 34%; font-weight: 600; }
   #schedule h3 { font-size: 17px; margin: 22px 0 6px; }
-  .program th { width: 116px; white-space: nowrap; font-weight: 400; }
+  .program th { width: 130px; white-space: nowrap; font-weight: 400; font-variant-numeric: tabular-nums; }
   .program .speaker { font-weight: 600; }
   .program .break td, .program .break th { color: var(--muted); }
   ul.people { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 40px; }
@@ -80,20 +78,27 @@
   @media (max-width: 560px) { ul.people { grid-template-columns: 1fr; } }
   .note { color: var(--muted); font-size: 14px; }
   img { max-width: 100%; height: auto; display: block; }
-  .hero { margin: 24px 0 0; }
-  .hero img { width: 100%; }
+  .hero { margin: 20px 0 0; }
+  .hero img { width: 100%; aspect-ratio: 3 / 1; object-fit: cover; object-position: 50% 51%; }
   .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0 0; }
   .gallery figure { margin: 0; }
   .gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
   .gallery figcaption { color: var(--muted); font-size: 13px; margin-top: 4px; }
-  @media (max-width: 560px) { .gallery { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) {
+    .wrap { padding-inline: 18px; }
+    .quick { gap: 4px 16px; }
+    .program th { width: 108px; padding-left: 0; }
+    .hero img { aspect-ratio: 2 / 1; }
+    .gallery { grid-template-columns: 1fr; }
+  }
   footer { border-top: 1px solid var(--line); margin-top: 40px; }
   footer .wrap { padding-top: 20px; padding-bottom: 32px; color: var(--muted); font-size: 14px; }
   @media print {
-    body.guide { color: #172136; background: white; font-size: 10.5pt; line-height: 1.36; }
+    :root { --bg: #fff; --fg: #000; --muted: #555; --card: #fff; --line: #ccc; }
+    body.guide { color: var(--fg); background: white; font-size: 10.5pt; line-height: 1.36; }
     .guide header, .guide nav, .guide main > section:not(#travel), .guide footer,
     .guide .online, .guide .actions, .guide #visa { display: none; }
-    .guide .paper { display: block; font-size: 10pt; color: #1f4e8c; }
+    .guide .paper { display: block; font-size: 10pt; }
     .guide main, .guide #travel { padding: 0; }
     .guide h2 { font-size: 18pt; margin-bottom: 6px; }
     .guide .directions h3 { margin: 10px 0 4px; font-size: 13pt; }
@@ -104,7 +109,6 @@
     .guide .directions figure { margin: 8px 0; }
     .guide .directions img { max-height: 85mm; width: auto; margin: auto; }
     .guide figcaption { font-size: 10pt; }
-    .guide a { color: #1f4e8c; }
   }
 </style>
 </head>
@@ -114,13 +118,14 @@
   <div class="wrap">
     <h1>Great Bay Workshop on<br>Intelligent Computing &amp; Optimization</h1>
     <p class="when">January 2–5, 2027 &middot; Talks on January 3–4</p>
-    <p class="where">Great Bay University, Songshan Lake Campus, Dongguan (located between Shenzhen and Guangzhou), China</p>
+    <p class="where">Great Bay University, Songshan Lake Campus, Dongguan, China</p>
     <div class="quick">
+      <a class="programme" href="gbwico-2027-programme-v1.pdf">Workshop programme (PDF)</a>
+      <a href="#schedule">Talk times</a>
       <a href="#hotel">Show taxi driver</a>
       <a href="#routes">Airport &amp; train directions</a>
       <a href="#visa">Visa-free entry</a>
     </div>
-    <p class="official"><a href="https://www.gbu.edu.cn/zthd_detail/1472.html">Official workshop announcement in English and Chinese</a></p>
     <figure class="hero"><img src="images/campus.jpg" width="1024" height="721" alt="Welcome banner on the Great Bay University campus"></figure>
   </div>
 </header>
@@ -150,11 +155,14 @@
       <dt>Invited speakers</dt><dd>About 20</dd>
       <dt>Tentative topics</dt><dd>Nonconvex, stochastic and nonsmooth optimization</dd>
     </dl>
+    <p class="official"><a href="https://www.gbu.edu.cn/zthd_detail/1472.html">Official workshop announcement in English and Chinese</a></p>
   </section>
 
   <section id="schedule">
     <h2>Schedule (tentative)</h2>
-    <p class="note">Each talk is 40 minutes, including 5 minutes for questions. All talks take place in Teaching Atrium B206. Times may still change.</p>
+    <p><a href="gbwico-2027-programme-v1.pdf">Workshop programme, version 1 (PDF)</a> &middot; See pages 4&ndash;5 for the schedule.</p>
+    <p>Please check your talk time. If you have a scheduling conflict, please email Yang Liu at <a href="mailto:liuy@gbu.edu.cn">liuy@gbu.edu.cn</a>.</p>
+    <p class="note">All times are local to Dongguan (UTC+8). Talks take place in Teaching Atrium B206. Each talk is 40 minutes, including 5 minutes for questions.</p>
     <h3>Saturday, January 2</h3>
     <p>Registration in the lobby of the <a href="#hotel">workshop hotel</a></p>
     <h3>Sunday, January 3</h3>
@@ -245,7 +253,7 @@
     </div>
 
     <h3 id="routes">From the airport or train station</h3>
-    <p>Follow signs to the official taxi rank and show the driver the card above. Allow extra time for traffic.</p>
+    <p>Dongguan lies between Shenzhen and Guangzhou. Follow signs to the official taxi rank and show the driver the card above. Allow extra time for traffic.</p>
     <ul>
       <li><strong>Shenzhen Bao'an (SZX)</strong> is the closer airport, about 1 hour by <a href="https://www.szairport.com/szairporten/czc/zlm_tt.shtml">taxi from SZX</a>.</li>
       <li><strong>Guangzhou Baiyun (CAN)</strong> is about 1&frac12; hours away by taxi.</li>
