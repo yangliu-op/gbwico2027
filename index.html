@@ -70,6 +70,11 @@
   #schedule h3 { font-size: 17px; margin: 22px 0 6px; }
   .program th { width: 130px; white-space: nowrap; font-weight: 400; font-variant-numeric: tabular-nums; }
   .program .speaker { font-weight: 600; }
+  .program .talk-title { display: block; line-height: 1.45; margin-top: 2px; overflow-wrap: anywhere; }
+  @media (max-width: 480px) {
+    .program th { width: 1%; padding-left: 0; font-size: 14px; }
+    .program td { padding-right: 0; }
+  }
   .program .break td, .program .break th { color: var(--muted); }
   ul.people { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 40px; }
   ul.people li { margin: 0; }
@@ -134,7 +139,6 @@
   <div class="wrap">
     <a href="#about">About</a>
     <a href="#schedule">Schedule</a>
-    <a href="#speakers">Participants</a>
     <a href="#organizers">Organizers</a>
     <a href="#travel">Travel &amp; visa</a>
     <a href="#gbu">About GBU</a>
@@ -161,66 +165,61 @@
   <section id="schedule">
     <h2>Schedule</h2>
     <p><a href="gbwico-2027-programme.pdf">Workshop programme (PDF)</a> &middot; See pages 4&ndash;5 for the schedule.</p>
-    <p>Please check your talk time. If you have a scheduling conflict, please email Yang Liu at <a href="mailto:liuy@gbu.edu.cn">liuy@gbu.edu.cn</a>.</p>
     <p class="note">All times are local to Dongguan (UTC+8). Talks take place in Teaching Atrium B206. Each talk is 40 minutes, including 5 minutes for questions.</p>
     <h3>Saturday, January 2</h3>
-    <p>Registration in the lobby of the <a href="#hotel">workshop hotel</a></p>
+    <table class="program">
+      <tr><th>14:00–21:00</th><td>Registration in the lobby of the <a href="#hotel">workshop hotel</a></td></tr>
+    </table>
     <h3>Sunday, January 3</h3>
     <table class="program">
       <tr class="break"><th>08:20–08:40</th><td>Opening ceremony</td></tr>
-      <tr><th>08:40–09:20</th><td><span class="speaker">Stephen Wright</span></td></tr>
-      <tr><th>09:20–10:00</th><td><span class="speaker">Zhi-Quan Luo (online)</span></td></tr>
+      <tr><th>08:40–09:20</th><td><span class="speaker">Stephen Wright</span>
+        <span class="talk-title">Third-Order Rates from Second-Order Information for Monotone Equations</span></td></tr>
+      <tr><th>09:20–10:00</th><td><span class="speaker">Zhi-Quan Luo (Online)</span></td></tr>
       <tr class="break"><th>10:00–10:30</th><td>Tea break</td></tr>
-      <tr><th>10:30–11:10</th><td><span class="speaker">Ya-Xiang Yuan</span></td></tr>
-      <tr><th>11:10–11:50</th><td><span class="speaker">Defeng Sun</span></td></tr>
+      <tr><th>10:30–11:10</th><td><span class="speaker">Ya-Xiang Yuan</span>
+        <span class="talk-title">A Nonconvergence Example for the DFP Method</span></td></tr>
+      <tr><th>11:10–11:50</th><td><span class="speaker">Defeng Sun</span>
+        <span class="talk-title">HPR Solver Family: Open-Source GPU-Accelerated First-Order Solvers for Large-Scale Optimization</span></td></tr>
       <tr class="break"><th>12:00–14:00</th><td>Lunch</td></tr>
-      <tr><th>14:00–14:40</th><td><span class="speaker">Huikang Liu</span></td></tr>
-      <tr><th>14:40–15:20</th><td><span class="speaker">Zi Xu</span></td></tr>
-      <tr><th>15:20–16:00</th><td><span class="speaker">Fred Roosta</span></td></tr>
+      <tr><th>14:00–14:40</th><td><span class="speaker">Huikang Liu</span>
+        <span class="talk-title">From LLM4MIP to Agentic Optimization: A New Paradigm for Mathematical Optimization</span></td></tr>
+      <tr><th>14:40–15:20</th><td><span class="speaker">Zi Xu</span>
+        <span class="talk-title">A Single-Loop Method with Optimal Leading-Order Oracle Complexity for Optimization and Game Stationarity in Nonconvex-Concave Minimax Optimization</span></td></tr>
+      <tr><th>15:20–16:00</th><td><span class="speaker">Fred Roosta</span>
+        <span class="talk-title">Inexact primal-dual Newton-MR for nonconvex optimization with equality constraints</span></td></tr>
       <tr class="break"><th>16:00–16:30</th><td>Tea break</td></tr>
-      <tr><th>16:30–17:10</th><td><span class="speaker">Yue Xie</span></td></tr>
-      <tr><th>17:10–17:50</th><td><span class="speaker">Jiaojiao Zhang</span></td></tr>
+      <tr><th>16:30–17:10</th><td><span class="speaker">Yue Xie</span>
+        <span class="talk-title">On Non-Euclidean and Parameter-Free Stochastic First-Order Methods for High-Dimensional Nonconvex Optimization</span></td></tr>
+      <tr><th>17:10–17:50</th><td><span class="speaker">Jiaojiao Zhang</span>
+        <span class="talk-title">Preserving Utility in Federated Learning: Composite Optimization and Differential Privacy</span></td></tr>
     </table>
     <h3>Monday, January 4</h3>
     <table class="program">
-      <tr><th>08:40–09:20</th><td><span class="speaker">Guanghui Lan</span></td></tr>
-      <tr><th>09:20–10:00</th><td><span class="speaker">Zhaosong Lu</span></td></tr>
+      <tr><th>08:40–09:20</th><td><span class="speaker">Guanghui Lan</span>
+        <span class="talk-title">Strong Solutions of Variational Inequalities</span></td></tr>
+      <tr><th>09:20–10:00</th><td><span class="speaker">Zhaosong Lu</span>
+        <span class="talk-title">First-order Methods for Nonconvex-Nonconcave Minimax Optimization</span></td></tr>
       <tr class="break"><th>10:00–10:30</th><td>Tea break</td></tr>
-      <tr><th>10:30–11:10</th><td><span class="speaker">Anthony Man-Cho So</span></td></tr>
-      <tr><th>11:10–11:50</th><td><span class="speaker">Yaohua Hu</span></td></tr>
+      <tr><th>10:30–11:10</th><td><span class="speaker">Anthony Man-Cho So</span>
+        <span class="talk-title">Dual Quaternion-Based SE(3)-Synchronization with Recovery Guarantees</span></td></tr>
+      <tr><th>11:10–11:50</th><td><span class="speaker">Yaohua Hu</span>
+        <span class="talk-title">Nonconvex Sparse Optimization: Theory, Algorithms and Applications</span></td></tr>
       <tr class="break"><th>12:00–14:00</th><td>Lunch</td></tr>
-      <tr><th>14:00–14:40</th><td><span class="speaker">Sebastian Pokutta</span></td></tr>
-      <tr><th>14:40–15:20</th><td><span class="speaker">Ruoyu Sun</span></td></tr>
-      <tr><th>15:20–16:00</th><td><span class="speaker">Ching-pei Lee</span></td></tr>
+      <tr><th>14:00–14:40</th><td><span class="speaker">Sebastian Pokutta</span>
+        <span class="talk-title">Frank-Wolfe Beyond Polytopes: Convergence on Non-Polyhedral Sets</span></td></tr>
+      <tr><th>14:40–15:20</th><td><span class="speaker">Ruoyu Sun</span>
+        <span class="talk-title">Efficient LLM Training via Weight Preconditioning and Low-Precision Optimizers</span></td></tr>
+      <tr><th>15:20–16:00</th><td><span class="speaker">Ching-pei Lee</span>
+        <span class="talk-title">Recent Progress on Error Bounds: Semismooth Newton under Degeneracy, and Transferability under C<sup>1</sup> Partial Smoothness</span></td></tr>
       <tr class="break"><th>16:00–16:30</th><td>Tea break</td></tr>
-      <tr><th>16:30–17:10</th><td><span class="speaker">Jianhao Ma</span></td></tr>
-      <tr><th>17:10–17:50</th><td><span class="speaker">Yang Liu</span></td></tr>
+      <tr><th>16:30–17:10</th><td><span class="speaker">Jianhao Ma</span>
+        <span class="talk-title">Recent Progress on Lower Bounds for Gradient Descent and Heavy-Ball Methods</span></td></tr>
+      <tr><th>17:10–17:50</th><td><span class="speaker">Yang Liu</span>
+        <span class="talk-title">A Trust-Region Tensor Method for Unconstrained Nonconvex Optimization</span></td></tr>
     </table>
     <h3>Tuesday, January 5</h3>
     <p>Open discussion in the morning and departures in the afternoon</p>
-  </section>
-
-  <section id="speakers">
-    <h2>Participants</h2>
-    <ul class="people">
-      <li><span class="name">Yu-Hong Dai</span><span class="aff">AMSS, Chinese Academy of Sciences</span></li>
-      <li><span class="name">Yaohua Hu</span><span class="aff">Shenzhen University</span></li>
-      <li><span class="name">Guanghui Lan</span><span class="aff">Georgia Institute of Technology</span></li>
-      <li><span class="name">Ching-pei Lee</span><span class="aff">Institute of Statistical Mathematics and University of Tokyo</span></li>
-      <li><span class="name">Huikang Liu</span><span class="aff">Shanghai Jiao Tong University</span></li>
-      <li><span class="name">Yongjin Liu</span><span class="aff">Fuzhou University</span></li>
-      <li><span class="name">Zhaosong Lu</span><span class="aff">University of Minnesota</span></li>
-      <li><span class="name">Zhi-Quan Luo</span><span class="aff">The Chinese University of Hong Kong, Shenzhen</span></li>
-      <li><span class="name">Jianhao Ma</span><span class="aff">Tsinghua University</span></li>
-      <li><span class="name">Sebastian Pokutta</span><span class="aff">Zuse Institute Berlin and TU Berlin</span></li>
-      <li><span class="name">Anthony Man-Cho So</span><span class="aff">The Chinese University of Hong Kong</span></li>
-      <li><span class="name">Defeng Sun</span><span class="aff">The Hong Kong Polytechnic University</span></li>
-      <li><span class="name">Ruoyu Sun</span><span class="aff">The Chinese University of Hong Kong, Shenzhen</span></li>
-      <li><span class="name">Stephen Wright</span><span class="aff">University of Wisconsin–Madison</span></li>
-      <li><span class="name">Yue Xie</span><span class="aff">The University of Hong Kong</span></li>
-      <li><span class="name">Zi Xu</span><span class="aff">Shanghai University</span></li>
-      <li><span class="name">Ya-Xiang Yuan</span><span class="aff">AMSS, Chinese Academy of Sciences</span></li>
-    </ul>
   </section>
 
   <section id="organizers">
@@ -229,7 +228,7 @@
       <li><span class="name">Zaiwen Wen</span><span class="aff">Peking University; Director, Center for Intelligent Computing, GBU</span></li>
       <li><span class="name">Qing Ling</span><span class="aff">Sun Yat-sen University; Executive Director, Center for Intelligent Computing, GBU</span></li>
       <li><span class="name">Fred Roosta</span><span class="aff">University of Queensland</span></li>
-      <li><span class="name">Jiaojiao Zhang</span><span class="aff">Great Bay University</span></li>
+      <li><span class="name">Jiaojiao Zhang</span><span class="aff">Center for Intelligent Computing, Great Bay University</span></li>
       <li><span class="name">Yang Liu</span><span class="aff">Center for Intelligent Computing, Great Bay University</span></li>
     </ul>
   </section>
@@ -256,7 +255,7 @@
     <p>Dongguan lies between Shenzhen and Guangzhou. Follow signs to the official taxi rank and show the driver the card above. Allow extra time for traffic.</p>
     <ul>
       <li><strong>Shenzhen Bao'an (SZX)</strong> is the closer airport, about 1 hour by <a href="https://www.szairport.com/szairporten/czc/zlm_tt.shtml">taxi from SZX</a>.</li>
-      <li><strong>Guangzhou Baiyun (CAN)</strong> is about 1&frac12; hours away by taxi.</li>
+      <li><strong>Guangzhou Baiyun (CAN)</strong> is about 1.5 hours away by taxi.</li>
       <li>For an <strong>airport coach</strong> from either airport, ask for Songshan Lake City Terminal (<span lang="zh-Hans">松山湖候机楼</span>). Check departure times on arrival. From the terminal, take a taxi to the hotel.</li>
       <li><strong>Train stations</strong> &middot; Dongguan South (<span lang="zh-Hans">东莞南站</span>) is about 30 minutes by taxi. Humen (<span lang="zh-Hans">虎门站</span>) is about 50 minutes.</li>
     </ul>
